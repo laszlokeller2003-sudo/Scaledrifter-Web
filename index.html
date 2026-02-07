@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScaleDrifter | AI Real Estate Intelligence</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Meta -->
+    <meta property="og:title" content="ScaleDrifter | AI Solutions for Everybody">
+    <meta property="og:description" content="The most advanced AI bot for Real Estate lead qualification and market analysis.">
+    <meta property="og:image" content="https://scaledrifter.com/assets/og-image.jpg">
+    <style>
+      body::-webkit-scrollbar {
+        display: none;
+      }
+      html::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+</head>
+<body class="">
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <nav>
+          <a href="index.html" class="logo">ScaleDrifter.</a>
+          <ul class="nav-links">
+            <li>
+              <a href="index.html" class="active" data-i18n="nav.home">Home</a>
+            </li>
+            <li>
+              <a href="features.html" data-i18n="nav.features">Features</a>
+            </li>
+            <li><a href="pricing.html" data-i18n="nav.pricing">Pricing</a></li>
+            <li>
+              <a href="dashboard-preview.html" data-i18n="nav.dashboard">Dashboard</a>
+            </li>
+            <li><div id="lang-switch" class="lang-toggle">EN | DE</div></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-text fade-in-up">
+        <h1 data-i18n="hero.title">Real Estate Intelligence.<br>Elevated.</h1>
+        <p data-i18n="hero.subtitle">
+          AI solutions for everybody. The most advanced bot for lead
+          qualification and market analysis.
+        </p>
+        <div class="cta-group">
+          <a href="pricing.html" class="btn btn-primary" data-i18n="hero.cta_primary">Get Started</a>
+          <a href="features.html" class="btn btn-outline" data-i18n="hero.cta_secondary">View Demo</a>
+        </div>
+      </div>
+
+      <div class="hero-visual fade-in-up">
+        <!-- Animated Bot UI Mockup -->
+        <div class="bot-mockup">
+          <div class="bot-header">ScaleDrifter Assistant</div>
+          <div class="bot-body">
+            <!-- Messages injected by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+      <div class="container">
+        <div class="logo-grid">
+          <span class="partner-logo">Global Real Estate</span>
+          <span class="partner-logo">Elite Finance</span>
+          <span class="partner-logo">Prime Properties</span>
+          <span class="partner-logo">ImmoInvest</span>
+          <span class="partner-logo">TrustHouse</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Preview -->
+    <section class="features-section container">
+      <div class="feature-grid">
+        <div class="feature-card glass-panel fade-in-up">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 3v18h18"></path>
+              <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"></path>
+            </svg>
+          </div>
+          <h3 data-i18n="features.card1_title">Market Analysis</h3>
+          <p data-i18n="features.card1_desc">
+            Real-time data processing for accurate property valuation.
+          </p>
+        </div>
+
+        <div class="feature-card glass-panel fade-in-up" style="transition-delay: 0.1s">
+          <div class="feature-icon">
+             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <h3 data-i18n="features.card2_title">Lead Qualification</h3>
+          <p data-i18n="features.card2_desc">
+            Automated vetting of potential buyers with AI interview logic.
+          </p>
+        </div>
+
+        <div class="feature-card glass-panel fade-in-up" style="transition-delay: 0.2s">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="12" y1="1" x2="12" y2="23"></line>
+              <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+          </div>
+          <h3 data-i18n="features.card3_title">Financial Check</h3>
+          <p data-i18n="features.card3_desc">
+            Instant creditworthiness assessment widgets.
+          </p>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Testimonials Section (New) -->
+    <section class="testimonials-section container" style="padding: 100px 40px; text-align: center;">
+        <h2 style="font-size: 2.5rem; margin-bottom: 60px;">What our partners say</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+            <div style="background: var(--card-bg); padding: 40px; border-radius: 24px; border: 1px solid var(--border-color);">
+                <p style="font-size: 1.1rem; color: var(--text-light); font-style: italic; margin-bottom: 20px;">"ScaleDrifter has completely transformed how we qualify leads. The bot feels incredibly human."</p>
+                <div style="font-weight: 600; color: var(--primary-color);">Sarah Jenkins</div>
+                <div style="font-size: 0.9rem; color: var(--text-light);">CEO, Prime Properties</div>
+            </div>
+            <div style="background: var(--card-bg); padding: 40px; border-radius: 24px; border: 1px solid var(--border-color);">
+                <p style="font-size: 1.1rem; color: var(--text-light); font-style: italic; margin-bottom: 20px;">"The financial pre-check saves us hours every week. A game changer for high-end real estate."</p>
+                 <div style="font-weight: 600; color: var(--primary-color);">Marcus Von Berg</div>
+                <div style="font-size: 0.9rem; color: var(--text-light);">Director, Elite Finance</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="#" class="logo" style="color: var(--text-color)">ScaleDrifter.</a>
+            <p style="color: var(--text-light); margin-top: 20px; font-size: 0.9rem">
+              Redefining real estate technology with precision AI.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="features.html">Features</a></li>
+              <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <ul class="footer-links">
+              <li><a href="#privacy">Privacy</a></li>
+              <li><a href="#terms">Terms</a></li>
+              <li><a href="#imprint">Imprint</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="copyright" data-i18n="footer.rights">
+          © 2026 ScaleDrifter. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

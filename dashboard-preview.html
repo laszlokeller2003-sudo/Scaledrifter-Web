@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | ScaleDrifter</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">ScaleDrifter.</a>
+        <div class="nav-links">
+             <a href="index.html" data-i18n="nav.home">Startseite</a>
+            <a href="features.html" data-i18n="nav.features">Funktionen</a>
+            <a href="pricing.html" data-i18n="nav.pricing">Preise</a>
+            <a href="dashboard-preview.html" class="active" data-i18n="nav.dashboard">Dashboard</a>
+             <div class="lang-toggle" id="lang-toggle">DE | EN</div>
+        </div>
+    </nav>
+
+    <div class="container" style="padding-top: 120px; text-align: center; min-height: 80vh;">
+        <h1 style="margin-bottom: 20px;">Sales Board Preview</h1>
+        <p style="color: #666; max-width: 600px; margin: 0 auto 40px auto;">
+            This is where your leads will appear. The interface is currently being connected to the live data stream.
+        </p>
+        
+        <!-- Dynamic Dashboard Container -->
+        <div id="dashboard-container" style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.05); padding: 40px; max-width: 900px; margin: 0 auto;">
+            <div style="display: flex; gap: 20px; margin-bottom: 30px; border-bottom: 1px solid var(--border-color); padding-bottom: 20px;">
+                <div style="font-weight: 600; color: var(--primary-color);">New Leads (<span id="lead-count">0</span>)</div>
+                <div style="color: var(--text-light);">Qualified</div>
+                <div style="color: var(--text-light);">Negotiation</div>
+            </div>
+            
+            <div id="leads-list">
+                <!-- Leads injected here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Dashboard Specific Logic (Inline for simplicity)
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.getElementById('leads-list');
+            const countSpan = document.getElementById('lead-count');
+            
+            // 1. Get Leads from LocalStorage
+            const leads = JSON.parse(localStorage.getItem('leads') || '[]');
+            
+            // 2. Default Demo Leads if empty
+            if (leads.length === 0) {
+                leads.push(
+                    { name: 'Dr. Weber', desc: 'Commercial Investment >2M', score: 88 }
+                );
+            }
+
+            // 3. Render
+            countSpan.textContent = leads.length;
+            container.innerHTML = ''; // Clear
+            
+            leads.forEach(lead => {
+                const card = document.createElement('div');
+                card.style.cssText = `
+                    text-align: left; 
+                    background: var(--bg-color); 
+                    padding: 20px; 
+                    border-radius: 12px; 
+                    margin-bottom: 15px; 
+                    border: 1px solid var(--border-color);
+                    animation: fadeIn 0.5s;
+                `;
+                card.innerHTML = `
+                    <div style="font-weight: 600; margin-bottom: 5px; color: var(--primary-color);">${lead.name}</div>
+                    <div style="font-size: 0.9rem; color: var(--text-light);">${lead.desc}</div>
+                    <div style="margin-top: 10px; font-size: 0.8rem; background: rgba(76, 175, 80, 0.1); color: var(--accent-color); display: inline-block; padding: 4px 8px; border-radius: 4px;">Score: ${lead.score}/100</div>
+                `;
+                container.appendChild(card);
+            });
+        });
+    </script>
+</body>
+</html>

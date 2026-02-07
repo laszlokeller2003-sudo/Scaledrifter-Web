@@ -1,0 +1,133 @@
+<html lang="de"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preise | ScaleDrifter AI</title>
+    <meta name="description" content="Flexible Preise für jeden Makler. Wählen Sie zwischen Standard, Professional und Enterprise mit ScaleDrifter AI.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+      body::-webkit-scrollbar {
+        display: none;
+      }
+      html::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+</head>
+<body class="antigravity-scroll-lock">
+    <nav class="navbar">
+        <a href="index.html" class="logo">ScaleDrifter.</a>
+        <div class="nav-links">
+            <a href="index.html" data-i18n="nav.home">Startseite</a>
+            <a href="features.html" data-i18n="nav.features">Funktionen</a>
+            <a href="pricing.html" class="active" data-i18n="nav.pricing">Preise</a>
+            <a href="dashboard-preview.html" data-i18n="nav.dashboard">Dashboard</a>
+            <div class="lang-toggle" id="lang-toggle">DE | EN</div>
+        </div>
+    </nav>
+
+    <div class="container" style="padding-top: 100px; text-align: center;">
+        <h1 data-i18n="pricing.title">Preise, die skalieren</h1>
+        
+        <div class="pricing-grid">
+            <!-- Standard -->
+            <div class="pricing-card">
+                <h3 class="tier-name" data-i18n="pricing.standard.name">Standard</h3>
+                <div class="price" data-i18n="pricing.standard.price">€149</div>
+                <ul class="features-list">
+                    <li data-i18n="pricing.standard.f1">1 Objekt-Bot</li>
+                    <li data-i18n="pricing.standard.f2">Standard-Qualifizierung</li>
+                    <li data-i18n="pricing.standard.f3">E-Mail Support</li>
+                </ul>
+                <a href="mailto:sales@scaledrifter.com?subject=Standard Plan Inquiry" class="btn btn-outline" data-i18n="pricing.standard.cta">Wählen</a>
+            </div>
+
+            <!-- Professional -->
+            <div class="pricing-card highlight">
+                <div class="badge" data-i18n="pricing.professional.badge">Meistgewählt</div>
+                <h3 class="tier-name" data-i18n="pricing.professional.name">Professional</h3>
+                <div class="price" data-i18n="pricing.professional.price">€349</div>
+                <ul class="features-list">
+                    <li data-i18n="pricing.professional.f1">Unbegrenzte Bots</li>
+                    <li data-i18n="pricing.professional.f2">Voller Kaufpotenzial-Score</li>
+                    <li data-i18n="pricing.professional.f3">Echtzeit-Marktanalyse</li>
+                    <li data-i18n="pricing.professional.f4">Prio-Support</li>
+                </ul>
+                <a href="mailto:sales@scaledrifter.com?subject=Professional Upgrade" class="btn btn-primary" style="background: white; color: #1a1a1a;" data-i18n="pricing.professional.cta">Jetzt Upgraden</a>
+            </div>
+
+            <!-- Enterprise -->
+            <div class="pricing-card">
+                <h3 class="tier-name" data-i18n="pricing.enterprise.name">Enterprise</h3>
+                <div class="price" data-i18n="pricing.enterprise.price">Individuell</div>
+                <ul class="features-list">
+                    <li data-i18n="pricing.enterprise.f1">Volle CRM-Integration</li>
+                    <li data-i18n="pricing.enterprise.f2">Eigene KI-Persona</li>
+                    <li data-i18n=\"pricing.enterprise.f3\">API-Zugriff</li>
+                </ul>
+                <a href="mailto:enterprise@scaledrifter.com?subject=Enterprise Solution" class="btn btn-outline" data-i18n="pricing.enterprise.cta">Kontaktieren</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Section (New) -->
+    <section class="faq-section container" style="padding: 80px 40px; max-width: 800px; margin: 0 auto;">
+        <h2 style="text-align: center; margin-bottom: 50px;" data-i18n="faq.title">Frequently Asked Questions</h2>
+        
+        <div class="faq-item" style="margin-bottom: 24px;">
+            <h4 style="font-size: 1.1rem; margin-bottom: 8px;" data-i18n="faq.q1">Can I cancel anytime?</h4>
+            <p style="color: var(--text-light);" data-i18n="faq.a1">Yes, all plans are monthly subscriptions. You can cancel or upgrade at any time with no hidden fees.</p>
+        </div>
+        
+        <div class="faq-item" style="margin-bottom: 24px;">
+            <h4 style="font-size: 1.1rem; margin-bottom: 8px;" data-i18n="faq.q2">How accurate is the AI scoring?</h4>
+            <p style="color: var(--text-light);" data-i18n="faq.a2">Our AI analyzes over 50 data points per interaction. In A/B tests, leads with a score >80 convert 3x faster than average.</p>
+        </div>
+
+        <div class="faq-item" style="margin-bottom: 24px;">
+            <h4 style="font-size: 1.1rem; margin-bottom: 8px;" data-i18n="faq.q3">Is my data secure?</h4>
+            <p style="color: var(--text-light);" data-i18n="faq.a3">Absolutely. We are GDPR compliant and host all data on encrypted servers in Frankfurt, Germany.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="#" class="logo" style="color: var(--text-color)">ScaleDrifter.</a>
+            <p style="color: var(--text-light); margin-top: 20px; font-size: 0.9rem">
+              Redefining real estate technology with precision AI.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="features.html">Features</a></li>
+              <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <ul class="footer-links">
+              <li><a href="#">Privacy</a></li>
+              <li><a href="#">Terms</a></li>
+              <li><a href="#">Imprint</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="copyright" data-i18n="footer.rights">
+          © 2026 ScaleDrifter. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body></html>
